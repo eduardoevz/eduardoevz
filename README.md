@@ -17,7 +17,10 @@ Trabajo con **Python y TypeScript**. Me interesa colaborar en proyectos de IA ap
 
 ## Tecnologías
 
-<img width="100%" src="./tecnologias.svg" alt="Lenguajes: Python TypeScript JavaScript Dart Java C. IA aplicada: PyTorch Gemini Transformers Mini-RAG MobileNetV3. Web: React Next.js HTML CSS. Móvil: Flutter React Native Expo. Backend: FastAPI Node.js. Datos: Firebase PostgreSQL Supabase. Herramientas: Git GitHub Vercel">
+<picture>
+  <source media="(max-width: 760px)" srcset="./tecnologias-movil.svg">
+  <img width="100%" src="./tecnologias.svg" alt="Lenguajes: Python TypeScript JavaScript Dart Java C. IA aplicada: PyTorch Gemini Transformers Mini-RAG MobileNetV3. Web: React Next.js HTML CSS. Móvil: Flutter React Native Expo. Backend: FastAPI Node.js. Datos: Firebase PostgreSQL Supabase. Herramientas: Git GitHub Vercel">
+</picture>
 
 ## Proyectos destacados
 
@@ -77,8 +80,8 @@ Organiza el seguimiento de la salud femenina y adapta la experiencia móvil a di
 ## Actividad en GitHub
 
 <p align="center">
-  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=eduardoevz&amp;show_icons=true&amp;hide_rank=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Contribuciones, solicitudes de cambio, incidencias y estrellas en GitHub">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoevz&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Distribución de lenguajes en mis repositorios públicos">
+  <img width="395" src="https://github-readme-stats.vercel.app/api?username=eduardoevz&amp;show_icons=true&amp;hide_rank=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Contribuciones, solicitudes de cambio, incidencias y estrellas en GitHub">
+  <img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoevz&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Distribución de lenguajes en mis repositorios públicos">
 </p>
 
 ### Rachas y contribuciones
