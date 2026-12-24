@@ -79,15 +79,19 @@ Organiza el seguimiento de la salud femenina y adapta la experiencia móvil a di
 
 ## Actividad en GitHub
 
+<a href="https://eduardoevz-actividad.vercel.app/api/actividad"><img width="100%" src="https://eduardoevz-actividad.vercel.app/api/actividad" alt="Total histórico de commits propios en todas las ramas. Abre el contador para ver la última actualización"></a>
+
+[Consultar el contador actualizado](https://eduardoevz-actividad.vercel.app/api/actividad) · Cada commit cuenta una sola vez, aunque aparezca en varias ramas.
+
+### Lenguajes y rachas
+
 <p align="center">
-  <img width="395" src="https://github-readme-stats.vercel.app/api?username=eduardoevz&amp;show_icons=true&amp;hide_rank=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Contribuciones, solicitudes de cambio, incidencias y estrellas en GitHub">
   <img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoevz&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Distribución de lenguajes en mis repositorios públicos">
+  <img width="430" src="https://github-readme-streak-stats.herokuapp.com/?user=eduardoevz&amp;theme=tokyonight&amp;hide_border=true&amp;locale=es" alt="Contribuciones acumuladas, racha actual y racha más larga">
 </p>
 
-### Rachas y contribuciones
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eduardoevz&amp;theme=tokyonight&amp;hide_border=true&amp;locale=es" alt="Contribuciones acumuladas, racha actual y racha más larga">
-</p>
+### Calendario de contribuciones
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/github-contribution-grid-snake-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/github-contribution-grid-snake.svg" alt="Una serpiente animada recorre mi calendario de contribuciones de GitHub">
