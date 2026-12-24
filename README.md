@@ -11,68 +11,64 @@
 
 ## Sobre mí
 
-Me interesa lo que pasa entre **recoger un dato y tomar una decisión**. En AgroEco, ese dato puede ser la foto de una hoja de café. En FinanceWise AI, dos balances que muestran cómo cambió la rentabilidad de un negocio.
+Entreno modelos de lenguaje en CPU y desarrollo aplicaciones web y móviles. Me interesa cómo cambia una predicción cuando el modelo puede consultar documentos locales y cómo llevar la visión artificial al campo, desde la foto de una hoja hasta el mapa de un brote.
 
-Desarrollo aplicaciones web y móviles y trabajo con **Python y visión artificial**. Ahora estoy profundizando en automatización y arquitecturas escalables. Me interesa colaborar en proyectos de IA aplicada o desarrollo web con Next.js.
+Trabajo con **Python y TypeScript**. Me interesa colaborar en proyectos de IA aplicada y desarrollo web con Next.js.
 
 ## Tecnologías
 
-| Área | Tecnologías presentes en mis proyectos |
-| :--- | :--- |
-| Lenguajes | Python · TypeScript · JavaScript · Java · C · Dart |
-| IA y visión artificial | PyTorch · MobileNetV3 · Gemini |
-| Web y móvil | React · Next.js · HTML · CSS · React Native · Expo |
-| API y datos | FastAPI · Firebase · Supabase · PostgreSQL |
+<img width="100%" src="./tecnologias.svg" alt="Lenguajes: Python TypeScript JavaScript Dart Java C. IA aplicada: PyTorch Gemini Transformers Mini-RAG MobileNetV3. Web: React Next.js HTML CSS. Móvil: Flutter React Native Expo. Backend: FastAPI Node.js. Datos: Firebase PostgreSQL Supabase. Herramientas: Git GitHub Vercel">
 
 ## Proyectos destacados
 
+### [CIRYN-1](https://github.com/eduardoevz/CIRYN-1) · Modelo de lenguaje bilingüe
+
+[![CIRYN-1, modelo bilingüe entrenado en CPU con recuperación local de documentos](https://raw.githubusercontent.com/eduardoevz/CIRYN-1/main/Documentacion/assets/ciryn1_banner.svg)](https://github.com/eduardoevz/CIRYN-1)
+
+Combina un Transformer entrenado en CPU con un buscador local que aporta contexto a las respuestas en español e inglés. [Ver la curva de entrenamiento](https://github.com/eduardoevz/CIRYN-1/blob/main/Documentacion/assets/ciryn1_pretraining_curve.svg)
+
+### [Nexora](https://github.com/eduardoevz/fullstack-27m) · Generación de código
+
+[![Nexora, modelo de lenguaje para programación entrenado en CPU](https://raw.githubusercontent.com/eduardoevz/fullstack-27m/main/docs/nexora_banner.svg)](https://github.com/eduardoevz/fullstack-27m)
+
+Explora cómo un modelo pequeño completa fragmentos de código. El repositorio muestra ejemplos de generación y documenta en qué casos falla. [Comparar las dos versiones](https://github.com/eduardoevz/fullstack-27m/blob/main/docs/nexora_v1_vs_v2.svg)
+
 <table>
 <tr>
-<td width="32%" align="center">
-<a href="https://raw.githubusercontent.com/eduardoevz/AgroEco/main/frontend/public/images/diseases/roya_cafe.jpg"><img src="https://raw.githubusercontent.com/eduardoevz/AgroEco/main/frontend/public/images/diseases/roya_cafe.jpg" width="100%" alt="Ejemplo de roya del café del catálogo de AgroEco"></a>
-</td>
-<td width="68%">
+<td width="31%" align="center"><a href="https://github.com/eduardoevz/AgroEco"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/AgroEco/main/frontend/public/images/diseases/roya_cafe.jpg" alt="Hoja con roya del café"></a></td>
+<td width="69%">
 
-### [AgroEco](https://github.com/eduardoevz/AgroEco) · Agricultura
+### [AgroEco](https://github.com/eduardoevz/AgroEco)
 
-A partir de una foto, ayuda a identificar posibles enfermedades en cultivos. Permite registrar la ubicación de cada caso y seguir los brotes en un mapa, incluso en zonas con conexión intermitente.
+Identifica posibles enfermedades a partir de fotografías de cultivos y ubica los casos en un mapa para seguir la evolución de los brotes.
 
-**Python · FastAPI · PyTorch · MobileNetV3 · Next.js · Firebase**
-
-[Ver código y modo de demostración](https://github.com/eduardoevz/AgroEco#readme)
+**PyTorch · FastAPI · Next.js**
 
 </td>
 </tr>
 <tr>
-<td align="center">
-<a href="https://raw.githubusercontent.com/eduardoevz/financewise-ai/main/docs/assets/analisis-financiero.png"><img src="https://raw.githubusercontent.com/eduardoevz/financewise-ai/main/docs/assets/portada-financewise.webp" width="100%" alt="Gráfico DuPont de FinanceWise AI. Abre la captura completa del análisis"></a>
-</td>
-<td>
+<td width="31%" align="center"><a href="https://github.com/eduardoevz/financewise-ai"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/financewise-ai/main/docs/assets/portada-financewise.webp" alt="Análisis DuPont de FinanceWise AI"></a></td>
+<td width="69%">
 
-### [FinanceWise AI](https://github.com/eduardoevz/financewise-ai) · Finanzas
+### [FinanceWise AI](https://github.com/eduardoevz/financewise-ai)
 
-Compara dos períodos contables y muestra cómo influyeron el margen, la rotación de activos y el apalancamiento en la rentabilidad. Permite exportar informes en PDF y Excel.
+Compara dos períodos contables y explica qué cambió en la rentabilidad del negocio.
 
-**Next.js · TypeScript · Firebase · Gemini**
+**Next.js · Firebase · Gemini**
 
-[Abrir la aplicación](https://financewise-ai.vercel.app/) (requiere cuenta) · [Prueba guiada con Excel](https://github.com/eduardoevz/financewise-ai#prueba-guiada-con-el-excel-de-ejemplo)
+[Abrir la aplicación](https://financewise-ai.vercel.app/) · [Prueba con Excel](https://github.com/eduardoevz/financewise-ai#prueba-guiada-con-el-excel-de-ejemplo)
 
 </td>
 </tr>
 <tr>
-<td align="center">
-<a href="https://raw.githubusercontent.com/eduardoevz/Volcanic-2026/main/Entregables_Hackathon/img/01_welcome.png"><img src="https://raw.githubusercontent.com/eduardoevz/Volcanic-2026/main/Entregables_Hackathon/img/01_welcome.png" width="46%" alt="Pantalla de bienvenida de Cora"></a>
-<a href="https://raw.githubusercontent.com/eduardoevz/Volcanic-2026/main/Entregables_Hackathon/img/11_biblioteca.png"><img src="https://raw.githubusercontent.com/eduardoevz/Volcanic-2026/main/Entregables_Hackathon/img/11_biblioteca.png" width="46%" alt="Biblioteca de salud de Cora"></a>
-</td>
-<td>
+<td width="31%" align="center"><a href="https://github.com/eduardoevz/Cora"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/Cora/main/mobile/assets/images/welcome_botanical_hero.jpg" alt="Ilustración botánica de bienvenida de Cora"></a></td>
+<td width="69%">
 
-### [Cora](https://github.com/eduardoevz/Volcanic-2026) · Salud móvil
+### [Cora](https://github.com/eduardoevz/Cora)
 
-Aplicación para mujeres en Nicaragua que adapta el contenido a cada etapa de vida. Reúne un calendario, una biblioteca de salud y un directorio de servicios. Proyecto del **Hackatón Nicaragua 2026**.
+Organiza el seguimiento de la salud femenina y adapta la experiencia móvil a distintas etapas de la vida.
 
-**React Native · Expo · TypeScript · Supabase · PostgreSQL**
-
-[Ver repositorio Volcanic-2026](https://github.com/eduardoevz/Volcanic-2026) · [Recorrido por la app](https://github.com/eduardoevz/Volcanic-2026/blob/main/docs/DEMO_SCRIPT.md)
+**Flutter · Dart · FastAPI**
 
 </td>
 </tr>
@@ -81,17 +77,19 @@ Aplicación para mujeres en Nicaragua que adapta el contenido a cada etapa de vi
 ## Actividad en GitHub
 
 <p align="center">
-  <img width="51%" src="https://github-readme-stats.vercel.app/api?username=eduardoevz&amp;show_icons=true&amp;hide_rank=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Contribuciones, solicitudes de cambio, incidencias y estrellas en GitHub">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoevz&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Distribución de lenguajes en mis repositorios públicos">
+  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=eduardoevz&amp;show_icons=true&amp;hide_rank=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Contribuciones, solicitudes de cambio, incidencias y estrellas en GitHub">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoevz&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" alt="Distribución de lenguajes en mis repositorios públicos">
 </p>
 
-<details>
-<summary>Ver rachas y calendario de contribuciones</summary>
+### Rachas y contribuciones
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=eduardoevz&amp;theme=tokyonight&amp;hide_border=true&amp;locale=es" alt="Contribuciones acumuladas, racha actual y racha más larga">
 </p>
-<img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/github-contribution-grid-snake.svg" alt="Una serpiente animada recorre mi calendario de contribuciones de GitHub">
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/github-contribution-grid-snake.svg" alt="Una serpiente animada recorre mi calendario de contribuciones de GitHub">
+</picture>
+
 
 <p align="center">
   <strong>¿Trabajas en un proyecto de IA, web o móvil?</strong><br>
