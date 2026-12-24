@@ -81,7 +81,7 @@ Organiza el seguimiento de la salud femenina y adapta la experiencia móvil a di
 
 <a href="https://eduardoevz-actividad.vercel.app/api/actividad"><img width="100%" src="https://eduardoevz-actividad.vercel.app/api/actividad" alt="Total histórico de commits propios en todas las ramas. Abre el contador para ver la última actualización"></a>
 
-[Consultar el contador actualizado](https://eduardoevz-actividad.vercel.app/api/actividad) · Cada commit cuenta una sola vez, aunque aparezca en varias ramas.
+El contador suma mis commits en todas las ramas y cuenta cada uno una sola vez. Las rachas y el calendario siguen los criterios de GitHub. [Ver el último recuento](https://eduardoevz-actividad.vercel.app/api/actividad)
 
 ### Lenguajes y rachas
 
@@ -105,3 +105,5 @@ Organiza el seguimiento de la salud femenina y adapta la experiencia móvil a di
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=eduardoevz&amp;label=Visitas+al+perfil&amp;color=39588c&amp;style=flat" alt="Contador de visitas al perfil">
 </p>
+
+<p align="center"><sub>Iconos de <a href="https://simpleicons.org/">Simple Icons</a></sub></p>
