@@ -1,26 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
-<title id="title">Eduardo Velásquez · IA aplicada y desarrollo de software · Nicaragua</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="t">
+<title id="t">Eduardo Velásquez · Desarrollo de software e inteligencia artificial · Nicaragua</title>
 <defs>
- <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#091425"/><stop offset=".52" stop-color="#122744"/><stop offset="1" stop-color="#544596"/></linearGradient>
- <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#89fff4"/><stop offset="1" stop-color="#72a3ff"/></linearGradient>
- <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#28406a"/><stop offset="1" stop-color="#081428"/></linearGradient>
- <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#90d6ff" opacity=".13"/></pattern>
+ <clipPath id="land"><rect width="1120" height="244" rx="16"/></clipPath>
+ <linearGradient id="h"><stop stop-color="#131a23"/><stop offset="1" stop-color="#1b293b"/></linearGradient>
 </defs>
-<rect width="1200" height="300" rx="20" fill="url(#sky)"/>
-<path fill="url(#grid)" d="M636 0H1180Q1200 0 1200 20V220H636Z"/>
-<g fill="#bbecff"><circle cx="717" cy="76" r="1"/><circle cx="803" cy="44" r="2"/><circle cx="1157" cy="78" r="3"/><circle cx="884" cy="67" r="1"/><circle cx="1100" cy="24" r="2"/><circle cx="680" cy="130" r="3"/><circle cx="750" cy="34" r="1"/><circle cx="852" cy="100" r="2"/><circle cx="1130" cy="117" r="3"/></g>
-<circle cx="1006" cy="122" r="82" fill="url(#sun)"/>
-<circle cx="1006" cy="122" r="96" fill="none" stroke="#93f9fb" opacity=".36"/>
-<path fill="#454b93" d="M580 224L720 175L768 151L868 185L1020 175L1110 130L1131 133L1200 171V235H580Z"/>
-<path fill="#192f55" d="M497 238Q730 211 870 94L907 96Q996 182 1200 218V248H497Z"/>
-<path fill="#396194" d="M870 94L907 96Q996 182 1166 212L1012 190L952 163L926 142L938 164L883 108L817 153Z"/>
-<path d="M620 221Q762 189 870 94L907 96Q996 182 1174 214" fill="none" stroke="#77defa" stroke-width="2"/>
-<path fill="#0a1a32" d="M0 214Q127 240 278 230T524 215L616 205L706 219L766 216L824 225L997 213L1109 201L1200 183V264H0Z"/>
-<path fill="url(#lake)" d="M0 231H1200V280Q1200 300 1180 300H20Q0 300 0 280Z"/>
-<g fill="none" stroke-linecap="round"><path stroke="#93f7fb" opacity=".68" stroke-width="3" d="M912 236h177m-136 6h82m12 0h20m-82 7h44m-61 6h38m10 0h26m-57 10h32m-11 9h14"/>
-<path stroke="#739cdf" opacity=".4" stroke-width="2" d="M0 245h350m65 0h120m117 14h125m-495 10h225m258-31h88m-34 41h109m152-20h120M63 278h107"/></g>
-<g font-family="Segoe UI,Arial,sans-serif">
-<text x="60" y="70" font-family="Consolas,monospace" font-size="20" letter-spacing="4" fill="#81f4ed">NICARAGUA</text>
-<text x="56" y="145" fill="#f3f8ff" font-size="65" font-weight="700" letter-spacing="-2">Eduardo Velásquez</text>
-<text x="60" y="192" fill="#c8dcff" font-size="28">IA aplicada y desarrollo de software</text>
-</g></svg>
+<g clip-path="url(#land)">
+<rect width="1120" height="244" fill="url(#h)"/>
+<g fill="none" stroke="#56708d">
+<circle cx="956" cy="103" r="61"/><circle cx="956" cy="103" r="48" stroke="#334b65"/>
+<path d="M714 164L787 124L874 169L970 146L1064 102L1134 140V197H714" fill="#203144"/>
+<path d="M581 190Q725 170 846 79L876 80Q986 165 1157 176V221H581Z" fill="#152232" stroke="#8baac8" stroke-width="2"/>
+<path d="M692 174L794 131L846 79L825 117L791 149M876 80L914 125L967 153L906 131L863 96L847 126" stroke="#354f6c"/>
+<path d="M505 194L702 171L827 190L915 173L1010 189L1128 162V250H505Z" fill="#101a26" stroke="none"/>
+<path d="M620 199H1120M711 209H876M889 219H1038M927 209H955" stroke="#465d77"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="59" font-size="20" letter-spacing="5" fill="#aac6e4">NICARAGUA</text>
+<text x="44" y="132" font-size="62" font-weight="650" letter-spacing="-2" fill="#f5f7fa">Eduardo Velásquez</text>
+<text x="48" y="182" font-size="28" fill="#d1dce8">Desarrollo de software e inteligencia artificial</text></g></g></svg>
