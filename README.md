@@ -40,9 +40,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en la evaluación `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros.
 
-<!-- PLACEHOLDER_MEDIA:ciryn | gif=assets/videos/ciryn.gif | mp4=assets/videos/ciryn.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de CIRYN-1 · pendiente. El GIF de vista previa irá en assets/videos/ciryn.gif y el MP4 en assets/videos/ciryn.mp4.">
+  <a href="./assets/videos/ciryn.mp4"><img width="100%" src="./assets/videos/ciryn.gif" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
 </p>
 
 <details>
@@ -73,9 +72,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** En fragmentos de 512 tokens, la sintaxis estricta de la versión 2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
 
-<!-- PLACEHOLDER_MEDIA:nexora | gif=assets/videos/nexora.gif | mp4=assets/videos/nexora.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de Nexora · pendiente. El GIF de vista previa irá en assets/videos/nexora.gif y el MP4 en assets/videos/nexora.mp4.">
+  <a href="./assets/videos/nexora.mp4"><img width="100%" src="./assets/videos/nexora.gif" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
 </p>
 
 <details>
@@ -108,9 +106,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** El catálogo documentado cubre **6 cultivos** y **20 patologías**. El backend incluye 7 pruebas automáticas con Pytest.
 
-<!-- PLACEHOLDER_MEDIA:agroeco | gif=assets/videos/agroeco.gif | mp4=assets/videos/agroeco.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de AgroEco · pendiente. El GIF de vista previa irá en assets/videos/agroeco.gif y el MP4 en assets/videos/agroeco.mp4.">
+  <a href="./assets/videos/agroeco.mp4"><img width="100%" src="./assets/videos/agroeco.gif" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
 </p>
 
 <details>
@@ -143,9 +140,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** En el Excel de ejemplo de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025.
 
-<!-- PLACEHOLDER_MEDIA:financewise | gif=assets/videos/financewise.gif | mp4=assets/videos/financewise.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de FinanceWise AI · pendiente. El GIF de vista previa irá en assets/videos/financewise.gif y el MP4 en assets/videos/financewise.mp4.">
+  <a href="./assets/videos/financewise.mp4"><img width="100%" src="./assets/videos/financewise.gif" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
 </p>
 
 <details>
@@ -178,9 +174,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** La versión publicada es **v3.0.0**, con APK oficial para Android 8.0 o superior.
 
-<!-- PLACEHOLDER_MEDIA:cora | gif=assets/videos/cora.gif | mp4=assets/videos/cora.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de Cora · pendiente. El GIF de vista previa irá en assets/videos/cora.gif y el MP4 en assets/videos/cora.mp4.">
+  <a href="./assets/videos/cora.mp4"><img width="100%" src="./assets/videos/cora.gif" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
 </p>
 
 <details>
@@ -215,9 +210,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 **Resultado.** El repositorio documenta **22 suites Jest / 142 tests** y RLS en más de 25 tablas.
 
-<!-- PLACEHOLDER_MEDIA:volcanic | gif=assets/videos/volcanic.gif | mp4=assets/videos/volcanic.mp4 -->
 <p align="center">
-  <img width="100%" src="./arcade/video-pendiente.svg" alt="Video explicativo de Volcanic-2026 · pendiente. El GIF de vista previa irá en assets/videos/volcanic.gif y el MP4 en assets/videos/volcanic.mp4.">
+  <a href="./assets/videos/volcanic.mp4"><img width="100%" src="./assets/videos/volcanic.gif" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
 </p>
 
 <details>
