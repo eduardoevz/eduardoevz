@@ -17,7 +17,7 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 <a href="#ciryn"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/mission.svg" alt="Current mission · Proyecto destacado con el push público más reciente"></a>
 
 <a name="proyectos"></a>
-### `04` LEVEL SELECT　/　Proyectos
+## `04` LEVEL SELECT　/　Proyectos
 
 <p>
   <a href="#ciryn">CIRYN-1</a> ·
@@ -29,17 +29,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 </p>
 
 <a id="ciryn" name="ciryn"></a>
-#### `LV.1` CIRYN-1
+<sub>`LV.1`</sub>
 
-**Problema.** Un modelo pequeño, entrenado solo con CPU, olvida hechos y no muestra de dónde sale cada respuesta.
+### CIRYN-1
 
-**Solución.** Asistente bilingüe español/inglés que consulta una base local y cita la fuente cuando hay evidencia.
+*Asistente bilingüe que responde en español o inglés y cita la fuente local de cada respuesta.*
 
-**Stack.** `Python · PyTorch · FastAPI · Next.js · SQLite FTS5`
+CIRYN-1 es un modelo de lenguaje de 10,62 millones de parámetros, con tokenizador propio y Mini-RAG local, diseñado y entrenado desde cero en un portátil sin GPU. Sirve para conversar sin depender de una API externa y para ver la ficha de la que sale la respuesta. CIRYN-1 Studio, con Next.js y FastAPI, busca en una base SQLite FTS5 y muestra la cita cuando hay evidencia.
 
-**Qué hice.** Diseñé, entrené y medí CIRYN-1 desde cero en un portátil sin GPU: tokenizador, Transformer, Mini-RAG local y CIRYN-1 Studio.
-
-**Resultado.** Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en la evaluación `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros.
+- **Problema:** Un modelo pequeño, entrenado solo con CPU, olvida hechos y no muestra de dónde sale cada respuesta.
+- **Solución:** Asistente bilingüe español/inglés que consulta una base local y cita la fuente cuando hay evidencia.
+- **Stack:** `Python · PyTorch · FastAPI · Next.js · SQLite FTS5`
+- **Qué hice:** Diseñé, entrené y medí CIRYN-1 desde cero en un portátil sin GPU: tokenizador, Transformer, Mini-RAG local y CIRYN-1 Studio.
+- **Resultado:** Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en la evaluación `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn"><img width="100%" src="./assets/videos/ciryn.gif" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
@@ -67,17 +69,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 ---
 
 <a id="nexora" name="nexora"></a>
-#### `LV.2` Nexora
+<sub>`LV.2`</sub>
 
-**Problema.** Completar o rellenar código en el cursor suele exigir un modelo grande o una GPU.
+### Nexora
 
-**Solución.** Modelo de código de 20,45 millones de parámetros, con autocompletado y relleno en el cursor, servido en un editor web local.
+*Editor local que completa el código y rellena el hueco donde está el cursor.*
 
-**Stack.** `Python · PyTorch · HTML · CSS · JavaScript`
+Nexora es la interfaz web del modelo `fullstack-27m` v2, un modelo de código de 20,45 millones de parámetros entrenado desde cero en la CPU de un portátil. Está pensada para quien escribe React, Next.js, TypeScript, JavaScript, Node o Python y quiere una sugerencia en el punto exacto de edición. El servidor local transmite la generación y el editor, en HTML, CSS y JavaScript, ofrece completar al final del archivo y rellenar en el cursor.
 
-**Qué hice.** Entrené `fullstack-27m` desde cero en CPU y construí Nexora, la interfaz local para completar y rellenar código.
-
-**Resultado.** En fragmentos de 512 tokens, la sintaxis estricta de la versión 2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
+- **Problema:** Completar o rellenar código en el cursor suele exigir un modelo grande o una GPU.
+- **Solución:** Modelo de código de 20,45 millones de parámetros, con autocompletado y relleno en el cursor, servido en un editor web local.
+- **Stack:** `Python · PyTorch · HTML · CSS · JavaScript`
+- **Qué hice:** Entrené `fullstack-27m` desde cero en CPU y construí Nexora, la interfaz local para completar y rellenar código.
+- **Resultado:** En fragmentos de 512 tokens, la sintaxis estricta de la versión 2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#nexora"><img width="100%" src="./assets/videos/nexora.gif" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
@@ -107,17 +111,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 ---
 
 <a id="agroeco" name="agroeco"></a>
-#### `LV.3` AgroEco
+<sub>`LV.3`</sub>
 
-**Problema.** En campo, un brote se diagnostica tarde y casi nunca queda ubicado en un mapa.
+### AgroEco
 
-**Solución.** Plataforma que reconoce posibles enfermedades del cultivo y registra el foco con GPS sobre OpenStreetMap.
+*Diagnóstico asistido de cultivos y mapa de brotes para el trabajo de campo.*
 
-**Stack.** `Next.js · FastAPI · PyTorch · MobileNetV3 · Gemini · Firebase`
+AgroEco es una plataforma para productores, cooperativas y técnicos que reconoce posibles enfermedades del cultivo y registra dónde aparece el foco. Analiza la foto según el órgano —hoja, tallo o fruto— con MobileNetV3 y Gemini, y ubica el caso con GPS sobre un mapa de OpenStreetMap. El seguimiento va de detectado a resuelto, y el catálogo documentado cubre 6 cultivos y 20 patologías.
 
-**Qué hice.** Construí el diagnóstico asistido, el mapa de brotes y el panel de seguimiento para productores y técnicos.
-
-**Resultado.** El catálogo documentado cubre **6 cultivos** y **20 patologías**. El backend incluye 7 pruebas automáticas con Pytest.
+- **Problema:** En campo, un brote se diagnostica tarde y casi nunca queda ubicado en un mapa.
+- **Solución:** Plataforma que reconoce posibles enfermedades del cultivo y registra el foco con GPS sobre OpenStreetMap.
+- **Stack:** `Next.js · FastAPI · PyTorch · MobileNetV3 · Gemini · Firebase`
+- **Qué hice:** Construí el diagnóstico asistido, el mapa de brotes y el panel de seguimiento para productores y técnicos.
+- **Resultado:** El catálogo documentado cubre **6 cultivos** y **20 patologías**. El backend incluye 7 pruebas automáticas con Pytest.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#agroeco"><img width="100%" src="./assets/videos/agroeco.gif" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
@@ -147,17 +153,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 ---
 
 <a id="financewise" name="financewise"></a>
-#### `LV.4` FinanceWise AI
+<sub>`LV.4`</sub>
 
-**Problema.** Comparar dos períodos contables a mano oculta qué factor movió la rentabilidad.
+### FinanceWise AI
 
-**Solución.** Carga estados financieros, valida el balance y desglosa el ROE con DuPont entre margen, rotación y apalancamiento.
+*Compara dos períodos contables y explica qué movió la rentabilidad.*
 
-**Stack.** `Next.js · TypeScript · Firebase · Genkit · Gemini`
+FinanceWise AI carga el balance general y el estado de resultados, comprueba que el balance cuadre y compara dos períodos para mostrar cambios en liquidez, endeudamiento y rentabilidad. El desglose DuPont separa la variación del ROE en margen, rotación de activos y apalancamiento, y el informe se exporta en Excel, Word o PDF. La desarrollé junto con Francisco Pilarte.
 
-**Qué hice.** Desarrollé la aplicación junto con Francisco Pilarte: importación, validación, análisis e informe exportable.
-
-**Resultado.** En el Excel de ejemplo de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025.
+- **Problema:** Comparar dos períodos contables a mano oculta qué factor movió la rentabilidad.
+- **Solución:** Carga estados financieros, valida el balance y desglosa el ROE con DuPont entre margen, rotación y apalancamiento.
+- **Stack:** `Next.js · TypeScript · Firebase · Genkit · Gemini`
+- **Qué hice:** Desarrollé la aplicación junto con Francisco Pilarte: importación, validación, análisis e informe exportable.
+- **Resultado:** En el Excel de ejemplo de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#financewise"><img width="100%" src="./assets/videos/financewise.gif" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
@@ -187,17 +195,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 ---
 
 <a id="cora" name="cora"></a>
-#### `LV.5` Cora
+<sub>`LV.5`</sub>
 
-**Problema.** El seguimiento de salud femenina suele ser un calendario genérico y depende de estar en línea.
+### Cora
 
-**Solución.** App móvil offline-first que adapta ciclo, chequeos y alertas a 7 etapas de vida.
+*App móvil que acompaña la salud de la mujer, incluso sin conexión.*
 
-**Stack.** `Flutter · Dart · FastAPI · PostgreSQL · Gemini`
+Cora es una aplicación Flutter offline-first que adapta paneles, algoritmos y vocabulario a 7 etapas de vida, de la adolescencia a la plenitud sénior. Cada registro se guarda primero en el dispositivo y se sincroniza después, de modo que el seguimiento funciona sin red. Los signos de alarma pasan por un triaje determinista antes de cualquier consulta al modelo, y la versión publicada es v3.0.0 para Android 8.0 o superior.
 
-**Qué hice.** Construí la app Flutter y el backend para el seguimiento longitudinal, con persistencia local y sincronización posterior.
-
-**Resultado.** La versión publicada es **v3.0.0**, con APK oficial para Android 8.0 o superior.
+- **Problema:** El seguimiento de salud femenina suele ser un calendario genérico y depende de estar en línea.
+- **Solución:** App móvil offline-first que adapta ciclo, chequeos y alertas a 7 etapas de vida.
+- **Stack:** `Flutter · Dart · FastAPI · PostgreSQL · Gemini`
+- **Qué hice:** Construí la app Flutter y el backend para el seguimiento longitudinal, con persistencia local y sincronización posterior.
+- **Resultado:** La versión publicada es **v3.0.0**, con APK oficial para Android 8.0 o superior.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora"><img width="100%" src="./assets/videos/cora.gif" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
@@ -229,17 +239,19 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 ---
 
 <a id="volcanic" name="volcanic"></a>
-#### `LV.6` Volcanic-2026
+<sub>`LV.6`</sub>
 
-**Problema.** Muchas apps de salud femenina están en inglés y no se adaptan al contexto nicaragüense ni a la etapa de vida.
+### Volcanic-2026
 
-**Solución.** Cora, app Expo/React Native para el Hackathon Nicaragua 2026, personaliza ciclo, biblioteca y asistente según la etapa declarada.
+*Cora del Hackathon Nicaragua 2026, adaptada a la etapa de vida que declara la usuaria.*
 
-**Stack.** `React Native · Expo · TypeScript · Supabase · Gemini`
+Volcanic-2026 es Cora, una app Expo y React Native pensada para acompañar la salud de mujeres nicaragüenses. El calendario, la biblioteca educativa y el asistente se adaptan a la etapa declarada, y cada superficie clínica muestra que el contenido no es un diagnóstico. El backend en Supabase aplica Row Level Security, y el asistente con Gemini cita fuentes de la biblioteca y deriva ante señales de alerta.
 
-**Qué hice.** Construí la app, el backend en Supabase con Row Level Security y el asistente con guardarraíles que no diagnostican.
-
-**Resultado.** El repositorio documenta **22 suites Jest / 142 tests** y RLS en más de 25 tablas.
+- **Problema:** Muchas apps de salud femenina están en inglés y no se adaptan al contexto nicaragüense ni a la etapa de vida.
+- **Solución:** Cora, app Expo/React Native para el Hackathon Nicaragua 2026, personaliza ciclo, biblioteca y asistente según la etapa declarada.
+- **Stack:** `React Native · Expo · TypeScript · Supabase · Gemini`
+- **Qué hice:** Construí la app, el backend en Supabase con Row Level Security y el asistente con guardarraíles que no diagnostican.
+- **Resultado:** El repositorio documenta **22 suites Jest / 142 tests** y RLS en más de 25 tablas.
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#volcanic"><img width="100%" src="./assets/videos/volcanic.gif" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
@@ -273,7 +285,7 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 [Código](https://github.com/eduardoevz/Volcanic-2026) · [Android](https://github.com/eduardoevz/Volcanic-2026/blob/main/releases/Cora-release-2026-08-26.apk)
 
 <a name="inventario"></a>
-### `05` INVENTORY　/　Tecnologías
+## `05` INVENTORY　/　Tecnologías
 
 <picture>
   <source media="(max-width: 760px)" srcset="./tecnologias-movil.svg">
@@ -285,7 +297,7 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 <img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/console.svg" alt="Snake.exe · Una serpiente recorre mi calendario de contribuciones">
 
 <a name="contacto"></a>
-### `07` CONTACT　/　Contacto
+## `07` CONTACT　/　Contacto
 
 <p align="center">
   <a href="mailto:eduemaveze@gmail.com"><kbd>✉ Correo</kbd></a> &nbsp;
