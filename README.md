@@ -12,7 +12,7 @@
 
 Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligencia artificial. Estudio Ingeniería en Sistemas en la Universidad Nacional de Ingeniería de Nicaragua.
 
-¿Cuánto puede aprender un modelo entrenado solo con CPU? Con **CIRYN-1** investigo cómo rastrear las fuentes de una respuesta. Con **Nexora** exploro cómo completar código justo donde estoy escribiendo. También desarrollo aplicaciones para la agricultura, las finanzas y la salud, incluido **Volcanic-2026**, el proyecto de Cora para el Hackathon Nicaragua 2026.
+¿Cuánto puede aprender un modelo entrenado solo con CPU? Con **CIRYN-1** investigo cómo rastrear las fuentes de una respuesta. Con **Cora** acompaño la salud de la mujer, incluso cuando el teléfono funciona sin conexión. También desarrollo Nexora, AgroEco, FinanceWise AI y Volcanic-2026.
 
 <a href="#ciryn"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/mission.svg" alt="Current mission · Proyecto destacado con el push público más reciente"></a>
 
@@ -21,70 +21,110 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 <p>
   <a href="#ciryn">CIRYN-1</a> ·
+  <a href="#cora">Cora</a> ·
   <a href="#nexora">Nexora</a> ·
   <a href="#agroeco">AgroEco</a> ·
   <a href="#financewise">FinanceWise AI</a> ·
-  <a href="#cora">Cora</a> ·
   <a href="#volcanic">Volcanic-2026</a>
 </p>
 
 <a id="ciryn" name="ciryn"></a>
-<sub>`LV.1`</sub>
 
-### CIRYN-1
+# [CIRYN-1](https://github.com/eduardoevz/CIRYN-1)　<sub>`LV.1`</sub>
 
-*Asistente bilingüe que responde en español o inglés y cita la fuente local de cada respuesta.*
+*Asistente bilingüe que responde en español o inglés y cita la ficha local de cada respuesta.*
 
-CIRYN-1 es un modelo de lenguaje de 10,62 millones de parámetros, con tokenizador propio y Mini-RAG local, diseñado y entrenado desde cero en un portátil sin GPU. Sirve para conversar sin depender de una API externa y para ver la ficha de la que sale la respuesta. CIRYN-1 Studio, con Next.js y FastAPI, busca en una base SQLite FTS5 y muestra la cita cuando hay evidencia.
+`Python · PyTorch · FastAPI · Next.js · SQLite FTS5`
 
-- **Problema:** Un modelo pequeño, entrenado solo con CPU, olvida hechos y no muestra de dónde sale cada respuesta.
-- **Solución:** Asistente bilingüe español/inglés que consulta una base local y cita la fuente cuando hay evidencia.
-- **Stack:** `Python · PyTorch · FastAPI · Next.js · SQLite FTS5`
-- **Qué hice:** Diseñé, entrené y medí CIRYN-1 desde cero en un portátil sin GPU: tokenizador, Transformer, Mini-RAG local y CIRYN-1 Studio.
-- **Resultado:** Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en la evaluación `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros.
+Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros, entrenado en un portátil sin GPU, e infiere a **118 tok/s** en CPU.
 
 <p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn"><img width="100%" src="./assets/videos/ciryn.gif" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn"><img width="100%" src="./assets/videos/ciryn.webp" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
 </p>
 
 <p align="center">
   <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn">Ver video y capturas</a>
   ·
   <a href="./assets/videos/ciryn.mp4">MP4</a>
+  ·
+  <a href="https://github.com/eduardoevz/CIRYN-1">Código</a>
 </p>
 
 <details>
 <summary>Ver capturas</summary>
 
-<p><img width="100%" src="./assets/ciryn.jpg" alt="CIRYN-1 Studio responde cuál es la capital de Francia."></p>
+CIRYN-1 Studio, con Next.js y FastAPI, busca en una base SQLite FTS5 de 25.272 fichas y muestra la cita cuando hay evidencia. La inferencia corre en local, sin API externa.
 
-<p><img width="100%" src="./assets/ciryn-fuentes.jpg" alt="CIRYN-1 Studio muestra la fuente local de la respuesta."></p>
+<p><img loading="lazy" width="100%" src="./assets/ciryn.jpg" alt="CIRYN-1 Studio responde cuál es la capital de Francia."></p>
 
-<p><a href="./assets/ciryn.jpg">01 Conversación</a> · <a href="./assets/ciryn-fuentes.jpg">02 Fuentes</a> · <a href="https://github.com/eduardoevz/CIRYN-1">Código</a></p>
+<p><img loading="lazy" width="100%" src="./assets/ciryn-fuentes.jpg" alt="CIRYN-1 Studio muestra la fuente local de la respuesta."></p>
+
+<p><a href="./assets/ciryn.jpg">01 Conversación</a> · <a href="./assets/ciryn-fuentes.jpg">02 Fuentes</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/CIRYN-1)
+---
+
+<a id="cora" name="cora"></a>
+
+# [Cora](https://github.com/eduardoevz/Cora)　<sub>`LV.2`</sub>
+
+*App móvil que acompaña la salud de la mujer y sigue usable cuando el teléfono funciona sin conexión.*
+
+`Flutter · Dart · FastAPI · PostgreSQL · Gemini`
+
+Adapta paneles y seguimiento a **7 etapas de vida**. Los signos de alarma pasan por un triaje determinista antes de cualquier consulta al modelo. La versión publicada es **v3.0.0**, con APK para Android 8.0 o superior.
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora"><img width="100%" src="./assets/videos/cora.webp" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/cora.mp4">MP4</a>
+  ·
+  <a href="https://github.com/eduardoevz/Cora">Código</a>
+  ·
+  <a href="https://github.com/eduardoevz/Cora/releases/tag/v3.0.0">Android</a>
+</p>
+
+<details>
+<summary>Ver capturas</summary>
+
+Cora adapta paneles, algoritmos y vocabulario a 7 etapas de vida, de la adolescencia a la plenitud sénior. La persistencia local usa Drift; el backend, FastAPI y PostgreSQL.
+
+<p align="center">
+  <img loading="lazy" width="280" src="./assets/cora.jpg" alt="Cora: elección de etapa de vida con un perfil ficticio.">
+</p>
+
+<p align="center">
+  <img loading="lazy" width="280" src="./assets/cora-prioridades.jpg" alt="Cora: selección de prioridades de seguimiento.">
+</p>
+
+<p><a href="./assets/cora.jpg">01 Etapa de vida</a> · <a href="./assets/cora-prioridades.jpg">02 Prioridades</a></p>
+
+</details>
 
 ---
 
 <a id="nexora" name="nexora"></a>
-<sub>`LV.2`</sub>
 
-### Nexora
+# [Nexora](https://github.com/eduardoevz/nexora)　<sub>`LV.3`</sub>
 
 *Editor local que completa el código y rellena el hueco donde está el cursor.*
 
-Nexora es la interfaz web del modelo `fullstack-27m` v2, un modelo de código de 20,45 millones de parámetros entrenado desde cero en la CPU de un portátil. Está pensada para quien escribe React, Next.js, TypeScript, JavaScript, Node o Python y quiere una sugerencia en el punto exacto de edición. El servidor local transmite la generación y el editor, en HTML, CSS y JavaScript, ofrece completar al final del archivo y rellenar en el cursor.
+`Python · PyTorch · HTML · CSS · JavaScript`
 
-- **Problema:** Completar o rellenar código en el cursor suele exigir un modelo grande o una GPU.
-- **Solución:** Modelo de código de 20,45 millones de parámetros, con autocompletado y relleno en el cursor, servido en un editor web local.
-- **Stack:** `Python · PyTorch · HTML · CSS · JavaScript`
-- **Qué hice:** Entrené `fullstack-27m` desde cero en CPU y construí Nexora, la interfaz local para completar y rellenar código.
-- **Resultado:** En fragmentos de 512 tokens, la sintaxis estricta de la versión 2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
+En fragmentos de 512 tokens, la sintaxis estricta de `fullstack-27m` v2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
+
+<details>
+<summary>Ver detalles, video y capturas</summary>
+
+Nexora es la interfaz web del modelo de código de 20,45 millones de parámetros, entrenado desde cero en la CPU de un portátil. Completa al final del archivo y rellena en el cursor para React, Next.js, TypeScript, JavaScript, Node o Python.
 
 <p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#nexora"><img width="100%" src="./assets/videos/nexora.gif" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#nexora"><img loading="lazy" width="100%" src="./assets/videos/nexora.webp" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
 </p>
 
 <p align="center">
@@ -93,40 +133,37 @@ Nexora es la interfaz web del modelo `fullstack-27m` v2, un modelo de código de
   <a href="./assets/videos/nexora.mp4">MP4</a>
 </p>
 
-<details>
-<summary>Ver capturas</summary>
+<p><img loading="lazy" width="100%" src="./assets/nexora.jpg" alt="Editor de Nexora con una función TypeScript lista para completar."></p>
 
-<p><img width="100%" src="./assets/nexora.jpg" alt="Editor de Nexora con una función TypeScript lista para completar."></p>
+<p><img loading="lazy" width="100%" src="./assets/editor.jpg" alt="Nexora rellena el cuerpo de una función en el cursor."></p>
 
-<p><img width="100%" src="./assets/editor.jpg" alt="Nexora rellena el cuerpo de una función en el cursor."></p>
+<p><img loading="lazy" width="100%" src="./assets/ficha.jpg" alt="Ficha del modelo fullstack-27m v2 con resultados medidos."></p>
 
-<p><img width="100%" src="./assets/ficha.jpg" alt="Ficha del modelo fullstack-27m v2 con resultados medidos."></p>
-
-<p><a href="./assets/nexora.jpg">01 Editor</a> · <a href="./assets/editor.jpg">02 Generación</a> · <a href="./assets/ficha.jpg">03 Modelo</a> · <a href="https://github.com/eduardoevz/nexora">Código</a></p>
+<p><a href="./assets/nexora.jpg">01 Editor</a> · <a href="./assets/editor.jpg">02 Generación</a> · <a href="./assets/ficha.jpg">03 Modelo</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/nexora)
+<p><a href="https://github.com/eduardoevz/nexora">Código</a></p>
 
 ---
 
 <a id="agroeco" name="agroeco"></a>
-<sub>`LV.3`</sub>
 
-### AgroEco
+# [AgroEco](https://github.com/eduardoevz/AgroEco)　<sub>`LV.4`</sub>
 
 *Diagnóstico asistido de cultivos y mapa de brotes para el trabajo de campo.*
 
-AgroEco es una plataforma para productores, cooperativas y técnicos que reconoce posibles enfermedades del cultivo y registra dónde aparece el foco. Analiza la foto según el órgano —hoja, tallo o fruto— con MobileNetV3 y Gemini, y ubica el caso con GPS sobre un mapa de OpenStreetMap. El seguimiento va de detectado a resuelto, y el catálogo documentado cubre 6 cultivos y 20 patologías.
+`Next.js · FastAPI · PyTorch · MobileNetV3 · Gemini · Firebase`
 
-- **Problema:** En campo, un brote se diagnostica tarde y casi nunca queda ubicado en un mapa.
-- **Solución:** Plataforma que reconoce posibles enfermedades del cultivo y registra el foco con GPS sobre OpenStreetMap.
-- **Stack:** `Next.js · FastAPI · PyTorch · MobileNetV3 · Gemini · Firebase`
-- **Qué hice:** Construí el diagnóstico asistido, el mapa de brotes y el panel de seguimiento para productores y técnicos.
-- **Resultado:** El catálogo documentado cubre **6 cultivos** y **20 patologías**. El backend incluye 7 pruebas automáticas con Pytest.
+El catálogo documentado cubre **6 cultivos** y **20 patologías**. Cada foco queda ubicado con GPS sobre OpenStreetMap.
+
+<details>
+<summary>Ver detalles, video y capturas</summary>
+
+AgroEco analiza la foto según el órgano —hoja, tallo o fruto— y sigue el caso de detectado a resuelto. El backend incluye 7 pruebas automáticas con Pytest.
 
 <p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#agroeco"><img width="100%" src="./assets/videos/agroeco.gif" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#agroeco"><img loading="lazy" width="100%" src="./assets/videos/agroeco.webp" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
 </p>
 
 <p align="center">
@@ -135,40 +172,37 @@ AgroEco es una plataforma para productores, cooperativas y técnicos que reconoc
   <a href="./assets/videos/agroeco.mp4">MP4</a>
 </p>
 
-<details>
-<summary>Ver capturas</summary>
+<p><img loading="lazy" width="100%" src="./assets/panel.jpg" alt="Panel de AgroEco con datos de demostración."></p>
 
-<p><img width="100%" src="./assets/panel.jpg" alt="Panel de AgroEco con datos de demostración."></p>
+<p><img loading="lazy" width="100%" src="./assets/agro-mapa.jpg" alt="Mapa epidemiológico de brotes en AgroEco."></p>
 
-<p><img width="100%" src="./assets/agro-mapa.jpg" alt="Mapa epidemiológico de brotes en AgroEco."></p>
+<p><img loading="lazy" width="100%" src="./assets/agro.jpg" alt="Focos georreferenciados en el mapa de AgroEco."></p>
 
-<p><img width="100%" src="./assets/agro.jpg" alt="Focos georreferenciados en el mapa de AgroEco."></p>
-
-<p><a href="./assets/panel.jpg">01 Panel</a> · <a href="./assets/agro-mapa.jpg">02 Mapa</a> · <a href="./assets/agro.jpg">03 Focos</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a href="https://github.com/eduardoevz/AgroEco">Código</a></p>
+<p><a href="./assets/panel.jpg">01 Panel</a> · <a href="./assets/agro-mapa.jpg">02 Mapa</a> · <a href="./assets/agro.jpg">03 Focos</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/AgroEco)
+<p><a href="https://github.com/eduardoevz/AgroEco">Código</a></p>
 
 ---
 
 <a id="financewise" name="financewise"></a>
-<sub>`LV.4`</sub>
 
-### FinanceWise AI
+# [FinanceWise AI](https://github.com/eduardoevz/financewise-ai)　<sub>`LV.5`</sub>
 
 *Compara dos períodos contables y explica qué movió la rentabilidad.*
 
-FinanceWise AI carga el balance general y el estado de resultados, comprueba que el balance cuadre y compara dos períodos para mostrar cambios en liquidez, endeudamiento y rentabilidad. El desglose DuPont separa la variación del ROE en margen, rotación de activos y apalancamiento, y el informe se exporta en Excel, Word o PDF. La desarrollé junto con Francisco Pilarte.
+`Next.js · TypeScript · Firebase · Genkit · Gemini`
 
-- **Problema:** Comparar dos períodos contables a mano oculta qué factor movió la rentabilidad.
-- **Solución:** Carga estados financieros, valida el balance y desglosa el ROE con DuPont entre margen, rotación y apalancamiento.
-- **Stack:** `Next.js · TypeScript · Firebase · Genkit · Gemini`
-- **Qué hice:** Desarrollé la aplicación junto con Francisco Pilarte: importación, validación, análisis e informe exportable.
-- **Resultado:** En el Excel de ejemplo de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025.
+En el Excel de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025: la mejora del margen neto compensó la rotación de activos y el apalancamiento.
+
+<details>
+<summary>Ver detalles, video y capturas</summary>
+
+La app carga el balance general y el estado de resultados, comprueba que el balance cuadre y exporta el informe en Excel, Word o PDF. La desarrollé junto con Francisco Pilarte.
 
 <p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#financewise"><img width="100%" src="./assets/videos/financewise.gif" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#financewise"><img loading="lazy" width="100%" src="./assets/videos/financewise.webp" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
 </p>
 
 <p align="center">
@@ -177,84 +211,37 @@ FinanceWise AI carga el balance general y el estado de resultados, comprueba que
   <a href="./assets/videos/financewise.mp4">MP4</a>
 </p>
 
-<details>
-<summary>Ver capturas</summary>
+<p><img loading="lazy" width="100%" src="./assets/panel-finanzas.jpg" alt="Panel de carga de FinanceWise AI."></p>
 
-<p><img width="100%" src="./assets/panel-finanzas.jpg" alt="Panel de carga de FinanceWise AI."></p>
+<p><img loading="lazy" width="100%" src="./assets/excel.jpg" alt="Validación del balance a partir del Excel de ejemplo."></p>
 
-<p><img width="100%" src="./assets/excel.jpg" alt="Validación del balance a partir del Excel de ejemplo."></p>
+<p><img loading="lazy" width="100%" src="./assets/finance.jpg" alt="Gráfico DuPont del análisis de Comercial Mirador."></p>
 
-<p><img width="100%" src="./assets/finance.jpg" alt="Gráfico DuPont del análisis de Comercial Mirador."></p>
-
-<p><a href="./assets/panel-finanzas.jpg">01 Panel</a> · <a href="./assets/excel.jpg">02 Excel</a> · <a href="./assets/finance.jpg">03 Análisis</a> · <a href="https://github.com/eduardoevz/financewise-ai">Código</a> · <a href="https://financewise-ai.vercel.app/">Demo</a></p>
+<p><a href="./assets/panel-finanzas.jpg">01 Panel</a> · <a href="./assets/excel.jpg">02 Excel</a> · <a href="./assets/finance.jpg">03 Análisis</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/financewise-ai) · [Demo](https://financewise-ai.vercel.app/)
-
----
-
-<a id="cora" name="cora"></a>
-<sub>`LV.5`</sub>
-
-### Cora
-
-*App móvil que acompaña la salud de la mujer, incluso sin conexión.*
-
-Cora es una aplicación Flutter offline-first que adapta paneles, algoritmos y vocabulario a 7 etapas de vida, de la adolescencia a la plenitud sénior. Cada registro se guarda primero en el dispositivo y se sincroniza después, de modo que el seguimiento funciona sin red. Los signos de alarma pasan por un triaje determinista antes de cualquier consulta al modelo, y la versión publicada es v3.0.0 para Android 8.0 o superior.
-
-- **Problema:** El seguimiento de salud femenina suele ser un calendario genérico y depende de estar en línea.
-- **Solución:** App móvil offline-first que adapta ciclo, chequeos y alertas a 7 etapas de vida.
-- **Stack:** `Flutter · Dart · FastAPI · PostgreSQL · Gemini`
-- **Qué hice:** Construí la app Flutter y el backend para el seguimiento longitudinal, con persistencia local y sincronización posterior.
-- **Resultado:** La versión publicada es **v3.0.0**, con APK oficial para Android 8.0 o superior.
-
-<p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora"><img width="100%" src="./assets/videos/cora.gif" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
-</p>
-
-<p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora">Ver video y capturas</a>
-  ·
-  <a href="./assets/videos/cora.mp4">MP4</a>
-</p>
-
-<details>
-<summary>Ver capturas</summary>
-
-<p align="center">
-  <img width="280" src="./assets/cora.jpg" alt="Cora: elección de etapa de vida con un perfil ficticio.">
-</p>
-
-<p align="center">
-  <img width="280" src="./assets/cora-prioridades.jpg" alt="Cora: selección de prioridades de seguimiento.">
-</p>
-
-<p><a href="./assets/cora.jpg">01 Etapa de vida</a> · <a href="./assets/cora-prioridades.jpg">02 Prioridades</a> · <a href="https://github.com/eduardoevz/Cora">Código</a> · <a href="https://github.com/eduardoevz/Cora/releases/tag/v3.0.0">Android</a></p>
-
-</details>
-
-[Código](https://github.com/eduardoevz/Cora) · [Android](https://github.com/eduardoevz/Cora/releases/tag/v3.0.0)
+<p><a href="https://github.com/eduardoevz/financewise-ai">Código</a> · <a href="https://financewise-ai.vercel.app/">Demo</a></p>
 
 ---
 
 <a id="volcanic" name="volcanic"></a>
-<sub>`LV.6`</sub>
 
-### Volcanic-2026
+# [Volcanic-2026](https://github.com/eduardoevz/Volcanic-2026)　<sub>`LV.6`</sub>
 
 *Cora del Hackathon Nicaragua 2026, adaptada a la etapa de vida que declara la usuaria.*
 
-Volcanic-2026 es Cora, una app Expo y React Native pensada para acompañar la salud de mujeres nicaragüenses. El calendario, la biblioteca educativa y el asistente se adaptan a la etapa declarada, y cada superficie clínica muestra que el contenido no es un diagnóstico. El backend en Supabase aplica Row Level Security, y el asistente con Gemini cita fuentes de la biblioteca y deriva ante señales de alerta.
+`React Native · Expo · TypeScript · Supabase · Gemini`
 
-- **Problema:** Muchas apps de salud femenina están en inglés y no se adaptan al contexto nicaragüense ni a la etapa de vida.
-- **Solución:** Cora, app Expo/React Native para el Hackathon Nicaragua 2026, personaliza ciclo, biblioteca y asistente según la etapa declarada.
-- **Stack:** `React Native · Expo · TypeScript · Supabase · Gemini`
-- **Qué hice:** Construí la app, el backend en Supabase con Row Level Security y el asistente con guardarraíles que no diagnostican.
-- **Resultado:** El repositorio documenta **22 suites Jest / 142 tests** y RLS en más de 25 tablas.
+El repositorio documenta **22 suites Jest / 142 tests** y Row Level Security en más de 25 tablas.
+
+<details>
+<summary>Ver detalles, video y capturas</summary>
+
+El calendario, la biblioteca educativa y el asistente se adaptan a la etapa declarada. Cada superficie clínica indica que el contenido no es un diagnóstico, y el asistente con Gemini cita fuentes de la biblioteca y deriva ante señales de alerta.
 
 <p align="center">
-  <a href="https://portfolio-eduardo-velasquez.vercel.app/#volcanic"><img width="100%" src="./assets/videos/volcanic.gif" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#volcanic"><img loading="lazy" width="100%" src="./assets/videos/volcanic.webp" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
 </p>
 
 <p align="center">
@@ -263,26 +250,23 @@ Volcanic-2026 es Cora, una app Expo y React Native pensada para acompañar la sa
   <a href="./assets/videos/volcanic.mp4">MP4</a>
 </p>
 
-<details>
-<summary>Ver capturas</summary>
-
 <p align="center">
-  <img width="280" src="./assets/volcanic-etapa.jpg" alt="Cora del hackathon: elección de etapa de vida.">
+  <img loading="lazy" width="280" src="./assets/volcanic-etapa.jpg" alt="Cora del hackathon: elección de etapa de vida.">
 </p>
 
 <p align="center">
-  <img width="280" src="./assets/volcanic-home.jpg" alt="Cora del hackathon: inicio con fase del ciclo y registro de ánimo.">
+  <img loading="lazy" width="280" src="./assets/volcanic-home.jpg" alt="Cora del hackathon: inicio con fase del ciclo y registro de ánimo.">
 </p>
 
 <p align="center">
-  <img width="280" src="./assets/volcanic-calendario.jpg" alt="Cora del hackathon: calendario de septiembre 2026.">
+  <img loading="lazy" width="280" src="./assets/volcanic-calendario.jpg" alt="Cora del hackathon: calendario de septiembre 2026.">
 </p>
 
-<p><a href="./assets/volcanic-etapa.jpg">01 Etapa</a> · <a href="./assets/volcanic-home.jpg">02 Inicio</a> · <a href="./assets/volcanic-calendario.jpg">03 Calendario</a> · <a href="https://github.com/eduardoevz/Volcanic-2026">Código</a> · <a href="https://github.com/eduardoevz/Volcanic-2026/blob/main/releases/Cora-release-2026-08-26.apk">Android</a></p>
+<p><a href="./assets/volcanic-etapa.jpg">01 Etapa</a> · <a href="./assets/volcanic-home.jpg">02 Inicio</a> · <a href="./assets/volcanic-calendario.jpg">03 Calendario</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/Volcanic-2026) · [Android](https://github.com/eduardoevz/Volcanic-2026/blob/main/releases/Cora-release-2026-08-26.apk)
+<p><a href="https://github.com/eduardoevz/Volcanic-2026">Código</a> · <a href="https://github.com/eduardoevz/Volcanic-2026/blob/main/releases/Cora-release-2026-08-26.apk">Android</a></p>
 
 <a name="inventario"></a>
 ## `05` INVENTORY　/　Tecnologías
