@@ -23,7 +23,7 @@ writeFileSync(dir + '/console.svg', s)
 // Public data only. No credentials, private repository names or untrusted SVG text.
 const missions = new Map([
   ['CIRYN-1', ['CIRYN-1', 'Rastrear fuentes en un modelo bilingüe', '#ciryn']],
-  ['fullstack-27m', ['Nexora', 'Completar código en el cursor con IA', '#nexora']],
+  ['nexora', ['Nexora', 'Completar código en el cursor con IA', '#nexora']],
   ['AgroEco', ['AgroEco', 'Detectar y ubicar brotes en cultivos', '#agroeco']],
   ['financewise-ai', ['FinanceWise AI', 'Explicar cambios en la rentabilidad', '#financewise']],
   ['Cora', ['Cora', 'Cuidar la salud incluso sin conexión', '#cora']],
