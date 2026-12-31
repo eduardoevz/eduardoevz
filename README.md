@@ -4,6 +4,7 @@
 <p align="center">
   <a href="#proyectos"><kbd>▶ Proyectos</kbd></a> &nbsp;
   <a href="#inventario"><kbd>▦ Tecnologías</kbd></a> &nbsp;
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/"><kbd>▣ Portafolio</kbd></a> &nbsp;
   <a href="#contacto"><kbd>✉ Contacto</kbd></a>
 </p>
 
@@ -41,7 +42,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** Con Mini-RAG activado, la precisión factual combinada fue **85,0 %** (17/20) en la evaluación `EXP-15-EVAL-V1_1-FINAL`. El modelo tiene 10,62 millones de parámetros.
 
 <p align="center">
-  <a href="./assets/videos/ciryn.mp4"><img width="100%" src="./assets/videos/ciryn.gif" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn"><img width="100%" src="./assets/videos/ciryn.gif" alt="Video stop-motion de CIRYN-1: el modelo bilingüe responde una pregunta y cita la fuente local que consultó."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#ciryn">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/ciryn.mp4">MP4</a>
 </p>
 
 <details>
@@ -73,7 +80,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** En fragmentos de 512 tokens, la sintaxis estricta de la versión 2 llegó a **72 %**. La inferencia en CPU midió **104 tok/s** con caché KV.
 
 <p align="center">
-  <a href="./assets/videos/nexora.mp4"><img width="100%" src="./assets/videos/nexora.gif" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#nexora"><img width="100%" src="./assets/videos/nexora.gif" alt="Video stop-motion de Nexora: el editor propone código en el cursor y cada propuesta se revisa antes de probarla."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#nexora">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/nexora.mp4">MP4</a>
 </p>
 
 <details>
@@ -85,11 +98,11 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 <p><img width="100%" src="./assets/ficha.jpg" alt="Ficha del modelo fullstack-27m v2 con resultados medidos."></p>
 
-<p><a href="./assets/nexora.jpg">01 Editor</a> · <a href="./assets/editor.jpg">02 Generación</a> · <a href="./assets/ficha.jpg">03 Modelo</a> · <a href="https://github.com/eduardoevz/fullstack-27m">Código</a></p>
+<p><a href="./assets/nexora.jpg">01 Editor</a> · <a href="./assets/editor.jpg">02 Generación</a> · <a href="./assets/ficha.jpg">03 Modelo</a> · <a href="https://github.com/eduardoevz/nexora">Código</a></p>
 
 </details>
 
-[Código](https://github.com/eduardoevz/fullstack-27m)
+[Código](https://github.com/eduardoevz/nexora)
 
 ---
 
@@ -107,7 +120,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** El catálogo documentado cubre **6 cultivos** y **20 patologías**. El backend incluye 7 pruebas automáticas con Pytest.
 
 <p align="center">
-  <a href="./assets/videos/agroeco.mp4"><img width="100%" src="./assets/videos/agroeco.gif" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#agroeco"><img width="100%" src="./assets/videos/agroeco.gif" alt="Video stop-motion de AgroEco: el mapa epidemiológico muestra dónde están los brotes del cultivo."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#agroeco">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/agroeco.mp4">MP4</a>
 </p>
 
 <details>
@@ -141,7 +160,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** En el Excel de ejemplo de Comercial Mirador, el ROE pasa de **30,00 %** en 2024 a **30,11 %** en 2025.
 
 <p align="center">
-  <a href="./assets/videos/financewise.mp4"><img width="100%" src="./assets/videos/financewise.gif" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#financewise"><img width="100%" src="./assets/videos/financewise.gif" alt="Video stop-motion de FinanceWise AI: se carga el Excel, se valida el balance y se analiza el cambio de rentabilidad."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#financewise">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/financewise.mp4">MP4</a>
 </p>
 
 <details>
@@ -175,7 +200,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** La versión publicada es **v3.0.0**, con APK oficial para Android 8.0 o superior.
 
 <p align="center">
-  <a href="./assets/videos/cora.mp4"><img width="100%" src="./assets/videos/cora.gif" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora"><img width="100%" src="./assets/videos/cora.gif" alt="Video stop-motion de Cora: se elige la etapa de vida y las prioridades de seguimiento, incluso sin conexión."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#cora">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/cora.mp4">MP4</a>
 </p>
 
 <details>
@@ -211,7 +242,13 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 **Resultado.** El repositorio documenta **22 suites Jest / 142 tests** y RLS en más de 25 tablas.
 
 <p align="center">
-  <a href="./assets/videos/volcanic.mp4"><img width="100%" src="./assets/videos/volcanic.gif" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#volcanic"><img width="100%" src="./assets/videos/volcanic.gif" alt="Video stop-motion de Volcanic-2026: inicio y calendario para seguir el ciclo según la etapa de vida."></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/#volcanic">Ver video y capturas</a>
+  ·
+  <a href="./assets/videos/volcanic.mp4">MP4</a>
 </p>
 
 <details>
@@ -253,7 +290,8 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 <p align="center">
   <a href="mailto:eduemaveze@gmail.com"><kbd>✉ Correo</kbd></a> &nbsp;
   <a href="https://www.linkedin.com/in/eduardo-velasquez-951ab9248/"><kbd>in LinkedIn</kbd></a> &nbsp;
-  <a href="https://github.com/eduardoevz?tab=repositories"><kbd>⌘ GitHub</kbd></a>
+  <a href="https://github.com/eduardoevz?tab=repositories"><kbd>⌘ GitHub</kbd></a> &nbsp;
+  <a href="https://portfolio-eduardo-velasquez.vercel.app/"><kbd>▣ Portafolio</kbd></a>
 </p>
 
 <a href="#inicio"><img width="100%" src="./arcade/fin.svg" alt="Stage Clear · Thanks for visiting · Play again · Volver al inicio"></a>
