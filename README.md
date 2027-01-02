@@ -14,7 +14,7 @@ Soy **Eduardo Velásquez**, desarrollador de software especializado en inteligen
 
 ¿Cuánto puede aprender un modelo entrenado solo con CPU? Con **CIRYN-1** investigo cómo rastrear las fuentes de una respuesta. Con **Cora** acompaño la salud de la mujer, incluso cuando el teléfono funciona sin conexión. También desarrollo Nexora, AgroEco, FinanceWise AI y Volcanic-2026.
 
-<a href="#proyectos"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/mission.svg" alt="Current mission · Proyecto destacado con el push público más reciente"></a>
+<a href="#ciryn"><img width="100%" src="https://raw.githubusercontent.com/eduardoevz/eduardoevz/output/mission.svg" alt="Current mission · Proyecto destacado con el push público más reciente"></a>
 
 <a name="proyectos"></a>
 ## `04` LEVEL SELECT　/　Proyectos
